@@ -1,0 +1,351 @@
+
+*{
+        box-sizing: border-box;
+    }
+    .top{
+        display: flex;
+        align-items: center;
+        width: 80%;
+        justify-content: space-between;
+      
+    }
+    .element{
+        display: flex;
+        gap: 20px;
+    }
+    header{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    
+        } 
+.bottom{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 85%;
+        color: gray;
+    }
+    .header .bottom img:hover, .bottom p:hover {
+        color: black;
+       
+        cursor: pointer;
+        
+
+    }
+    header{
+        /* background-color: rgba(128, 128, 128, 0.16);
+        position: fixed;
+        z-index: 5;
+        width: 100%; */
+         position: sticky;
+  top: 0;
+  width: 100%;
+  background: #726e6e37; /* цвет фона, чтобы текст не просвечивал */
+  z-index: 1000;
+    }
+    
+.topoftop {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    grid-auto-flow: column;
+    gap: 100px;
+}
+
+select {
+    padding:10px;
+    border-radius:10px;
+    width:300px;
+}
+
+option {
+    padding:20px;
+}
+
+.country {
+    padding:10px 20px;
+    background-color: black;
+    color: white;
+    border-radius:10px;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    place-content: center;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.info {
+    background-color: black;
+    color: white;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    align-items: center;
+    font-family: sans-serif;
+    overflow: hidden;
+    
+}
+
+.name {
+    text-align: center;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about {
+    font-weight:900;
+    font-size: 35px;
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.date {
+    letter-spacing:1px;
+    color: grey;
+    font-size:18px;
+}
+
+.buy {
+    background-color: blue;
+    color: white;
+    padding:15px;
+    font-size:19px;
+    border-radius:40px;
+    width:160px;
+    border-style: none;
+}
+
+.buy:hover {
+    background-color: rgb(0, 0, 139);
+    cursor: pointer;
+}
+
+.learn {
+    opacity:1;
+    color: white;
+    background-color: transparent;
+    padding:15px;
+    color: blue;
+    border-radius:40px;
+    border-style: none;
+    border:1px solid blue;
+    width:80px;
+    font-size:19px;
+
+}
+
+.learn:hover {
+    background-color: blue;
+    color: black;
+    cursor: pointer;
+}
+
+.buttons {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    place-content: center;
+    justify-items: center;
+}
+.iPhone17 {
+    display: grid;
+    place-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+
+.photo17 {
+    overflow: hidden;
+    margin-bottom:-200px;
+}
+
+.Air {
+    font-family: sans-serif;
+    margin-top:50px;
+    background-color: aliceblue;
+    overflow: hidden;
+}
+
+.Airphone {
+    overflow: hidden;
+    display: grid;
+    place-items: end;
+    margin-top:-160px;
+    margin-bottom: 50px;
+    overflow: hidden;
+    margin-left: 280px;
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+p {
+    font-family: sans-serif;
+}
+
+.chromatic {
+    display: grid;
+    align-items: center;
+    place-content: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: aliceblue;
+}
+
+.last {
+    color: white;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    align-items: center;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.chrchromaticphoto {
+    overflow: hidden;
+    margin-top: 50px;
+}
+body {
+        background: #fafafa;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        grid-template-rows: repeat(3, 33%);
+        gap: 20px;
+        max-width: 100%;
+        background: #fafafa;
+        margin-left: 40px;
+      }
+      .card {
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 270px;
+        text-align: center;
+        position: relative;
+        background: #f5f5f7;
+      }
+      .card.dark {
+        background: #101010;
+        color: #fff;
+      }
+      .card img {
+        width: 650px;
+        z-index: 0;
+        position: relative;
+        margin-top: 300px;
+        object-fit: cover;
+      }
+      .product-title {
+        font-size: 3rem;
+        font-weight: 600;
+        color: #111;
+        margin-bottom: 14px;
+        letter-spacing: -1px;
+        text-align: center;
+      }
+      .card {
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+      .card .apple {
+        font-size: 1.1em;
+        font-weight: bold;
+        font-family: "SF Pro", "Arial", sans-serif;
+        letter-spacing: -1px;
+      }
+      .card {
+        color: #868686;
+        font-size: 0.99rem;
+      }
+      .subtitle {
+        font-size: 1.4rem;
+        color: #222;
+        margin-bottom: 8px;
+        text-align: center;
+        font-weight: 400;
+      }
+      .card.dark {
+        color: #d8d8d8;
+        padding: 0;
+        margin: 0;
+      }
+      .card .actions {
+        margin-top: 18px;
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+      }
+      .btn {
+        background: #0071e3;
+        color: #fff;
+        border: none;
+        border-radius: 22px;
+        padding: 7px 20px;
+        font-weight: 500;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        text-decoration: none;
+        outline: none;
+        z-index: 1;
+      }
+      .btn.secondary {
+        background: #fff;
+        color: #0071e3;
+        border: 1px solid #0071e3;
+        z-index: 1;
+      }
+      .product {
+        z-index: 999;
+        position: absolute;
+        margin-bottom: 200px;
+      }
+      .note {
+        color: #8e8e93;
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      .apple img {
+        width: 50px;
+      }
+      .product1 {
+        margin-top: -220px;
+      }
+      .apple {
+        margin-top: 100px;
+        height: 50px;
+      }
+      .product2 {
+        margin-top: 15px;
+      }
+      .product4 {
+      }
